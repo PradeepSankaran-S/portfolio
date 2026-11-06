@@ -830,23 +830,24 @@
                         </div>
 
                         <!-- 
-                            NOTE ON FORM ENDPOINT:
-                            To connect your own endpoint, set data-endpoint="https://formspree.io/f/YOUR_ID"
-                            or "https://api.web3forms.com/submit". If left as default, the form gracefully
-                            opens your system mail client with prefilled details.
+                            Web3Forms API endpoint connected with your access key.
+                            Submissions are delivered directly to pradeepsankaran70@gmail.com.
                         -->
-                        <form id="contact-form" novalidate>
+                        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" data-endpoint="https://api.web3forms.com/submit" data-access-key="7c15e510-d2cb-488e-b686-c61140218306" novalidate>
+                            <input type="hidden" name="access_key" value="7c15e510-d2cb-488e-b686-c61140218306">
+                            <input type="hidden" name="from_name" value="Portfolio Contact">
+                            <input type="hidden" name="subject" value="New Contact Message from Portfolio">
                             <div class="form-group">
                                 <label for="form-name" class="form-label">Name *</label>
-                                <input type="text" id="form-name" class="form-input" placeholder="Your Name" required aria-required="true">
+                                <input type="text" id="form-name" name="name" class="form-input" placeholder="Your Name" required aria-required="true">
                             </div>
                             <div class="form-group">
                                 <label for="form-email" class="form-label">Email Address *</label>
-                                <input type="email" id="form-email" class="form-input" placeholder="you@example.com" required aria-required="true">
+                                <input type="email" id="form-email" name="email" class="form-input" placeholder="you@example.com" required aria-required="true">
                             </div>
                             <div class="form-group">
                                 <label for="form-message" class="form-label">Message *</label>
-                                <textarea id="form-message" class="form-input" placeholder="Describe your project, role, or question..." required aria-required="true"></textarea>
+                                <textarea id="form-message" name="message" class="form-input" placeholder="Describe your project, role, or question..." required aria-required="true"></textarea>
                             </div>
                             <button type="submit" id="form-submit-btn" class="btn btn-primary" style="width: 100%;">
                                 <span id="form-btn-text">Send Message</span>

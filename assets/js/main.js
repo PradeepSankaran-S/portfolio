@@ -371,23 +371,39 @@ contactForm.addEventListener('submit', async (e) => {
     formSubmitBtn.disabled = true;
     formBtnText.textContent = "Sending...";
 
-    const endpoint = contactForm.getAttribute('data-endpoint');
+    const endpoint = contactForm.getAttribute('data-endpoint') || contactForm.getAttribute('action');
+    const accessKey = contactForm.getAttribute('data-access-key') || (contactForm.querySelector('input[name="access_key"]')?.value);
 
     if (endpoint && endpoint.startsWith('http')) {
         try {
+            const payload = {
+                name,
+                email,
+                message
+            };
+            if (accessKey) {
+                payload.access_key = accessKey;
+                payload.from_name = 'Portfolio Contact';
+                payload.subject = `New Contact Message from ${name} (Portfolio)`;
+            }
+
             const response = await fetch(endpoint, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-                body: JSON.stringify({ name, email, message })
+                body: JSON.stringify(payload)
             });
-            if (response.ok) {
+
+            const result = await response.json().catch(() => ({}));
+
+            if (response.ok && (result.success !== false)) {
+                formSuccess.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Thank you, ${name}! Your message has been sent successfully. It has been delivered directly to my inbox.</span>`;
                 formSuccess.style.display = 'flex';
                 contactForm.reset();
             } else {
-                throw new Error('Service responded with error');
+                throw new Error(result.message || 'Service responded with error');
             }
         } catch (err) {
-            formErrorMsg.textContent = "Submission failed. Please email pradeepsankaran70@gmail.com directly.";
+            formErrorMsg.textContent = err.message || "Submission failed. Please email pradeepsankaran70@gmail.com directly.";
             formError.style.display = 'flex';
         } finally {
             formSubmitBtn.disabled = false;
