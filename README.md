@@ -22,7 +22,7 @@ portfolio/
 │           ├── foode/
 │           └── howdy-chats/
 └── resume/
-    └── Pradeep_S_Flutter_Developer_Resume.pdf
+    └── Pradeep_S_Flutter_Developer.pdf
 ```
 
 ## Run locally

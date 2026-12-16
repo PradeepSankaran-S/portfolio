@@ -29,10 +29,10 @@ const projectDetails = {
         overview: "TAEI is Tamil Nadu's state emergency care platform. It links ambulances, hospital emergency departments and district medical centers so trauma cases are handled consistently.",
         problem: "In trauma care, every minute counts. Paper triage and long multi-step forms slowed doctors down during the first critical hour.",
         contributions: [
-            "Reworked the mobile triage screens for use in busy emergency departments.",
-            "Reorganized layouts so the most critical patient data is visible first.",
-            "Added error handling for API responses so the app copes with unreliable networks.",
-            "Standardized text sizes and the color coding used for trauma severity."
+            "Developed and refined KPI dashboards for trauma, STEMI, stroke and emergency care workflows.",
+            "Organized clinical indicators and institutional dashboard data into readable, responsive layouts.",
+            "Reworked emergency triage screens so critical patient data is visible at a glance.",
+            "Added API error handling and standardized trauma severity color coding and typography."
         ],
         stack: ["Flutter", "Dart", "GetX", "HTTP Client", "Clean Architecture"],
         links: [
