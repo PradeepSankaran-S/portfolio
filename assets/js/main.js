@@ -29,10 +29,9 @@ const projectDetails = {
         overview: "TAEI is Tamil Nadu's state emergency care platform. It links ambulances, hospital emergency departments and district medical centers so trauma cases are handled consistently.",
         problem: "In trauma care, every minute counts. Paper triage and long multi-step forms slowed doctors down during the first critical hour.",
         contributions: [
-            "Developed and refined KPI dashboards for trauma, STEMI, stroke and emergency care workflows.",
-            "Organized clinical indicators and institutional dashboard data into readable, responsive layouts.",
-            "Reworked emergency triage screens so critical patient data is visible at a glance.",
-            "Added API error handling and standardized trauma severity color coding and typography."
+            "Developed and refined KPI dashboards for Trauma, STEMI, Stroke, PREM and emergency care workflows.",
+            "Integrated institutional dashboard data and organized clinical KPI responses.",
+            "Structured clinical indicators into readable, responsive layouts with reliable JSON processing."
         ],
         stack: ["Flutter", "Dart", "GetX", "HTTP Client", "Clean Architecture"],
         links: [
@@ -62,10 +61,10 @@ const projectDetails = {
         overview: "A healthcare app that connects patients, clinics and doctors for online consultations, appointment booking and health records.",
         problem: "Long live-monitoring sessions made the UI lag and used too much memory on mid-range phones.",
         contributions: [
-            "Built dashboard screens that show doctors real-time vitals and patient metrics.",
-            "Reduced unnecessary rebuilds and listeners to fix UI lag during long monitoring sessions.",
-            "Integrated the AI-assisted health consultation feature.",
-            "Simplified the login and onboarding flows for doctors and patients."
+            "Developed patient and doctor interfaces for appointments, profiles and healthcare dashboards.",
+            "Worked on prescription, lab, chat and notification module interfaces.",
+            "Supported separate doctor and patient application flavors with shared UI components.",
+            "Refined rendering of patient metrics and monitoring screens for responsive layouts."
         ],
         stack: ["Flutter", "Dart", "Provider", "REST APIs", "Firebase"],
         link: null,
@@ -77,12 +76,12 @@ const projectDetails = {
         overview: "A food app covering table booking, dine-in menus and home delivery with live courier tracking.",
         problem: "The cart, restaurant availability, live driver locations and payment callbacks all change at once, so the app needed one consistent way to manage state.",
         contributions: [
-            "Built the front end and a single API layer for both food ordering and table booking.",
-            "Added live delivery tracking on Google Maps with custom markers and routes.",
+            "Developed food ordering, dine-in reservation and delivery workflows across customer, restaurant and delivery partner modules.",
+            "Integrated live geolocation, Google Maps tracking and reactive REST API data updates with GetX.",
             "Integrated Razorpay checkout, including handling failed payments.",
-            "Used GetX so the cart and totals update instantly."
+            "Supported Jenkins test builds, functional testing and cross-module integration fixes."
         ],
-        stack: ["Flutter", "Dart", "GetX", "Google Maps SDK", "Razorpay", "REST APIs"],
+        stack: ["Flutter", "Dart", "GetX", "Google Maps SDK", "Razorpay", "REST APIs", "Jenkins"],
         link: null
     },
     howdy: {

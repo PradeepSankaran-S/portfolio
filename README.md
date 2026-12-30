@@ -16,13 +16,13 @@ portfolio/
 │   ├── js/main.js              # Theme toggle, nav, galleries, modals, contact form
 │   └── images/
 │       ├── favicon.svg
-│       ├── profile.jpg
+│       ├── profile.png
 │       └── screenshots/        # App screenshots (WebP, max 1080px wide)
 │           ├── timesmed/
 │           ├── foode/
 │           └── howdy-chats/
 └── resume/
-    └── Pradeep_S_Flutter_Developer.pdf
+    └── Pradeep_S_Flutter_Developer_Resume.pdf
 ```
 
 ## Run locally
